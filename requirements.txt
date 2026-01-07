@@ -1,0 +1,7 @@
+openai
+mlx-lm
+mlx-vlm
+colorama
+requests
+llama-cpp-python
+huggingface-hub
